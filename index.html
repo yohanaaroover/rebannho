@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rebannho - Gestão Inteligente de rebanhos</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo"> Rebannho.</a>
+            <button class="menu-toggle" id="menu-toggle"></button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#funcionalidades">Funcionalidades</a></li>
+                <li><a href="#planos">Planos</a></li>
+                <li><a href="#contato">Contato</a></li>
+                <li><button class="btn btn-outline" id="btn-login">Entrar</button></li>
+                <li><button class="btn btn-primary" id="btn-cadastro">Solicite seu sistema</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Seção Principal (Hero) -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>O planejamento completo da sua invernada na palma da mão</h1>
+            <p>Gerencie histórico veterinário, nutrição, reprodução e custos de cada animal em uma única plataforma intuitiva.</p>
+            <div class="hero-buttons">
+                <a href="#planos" class="btn btn-accent">Começar Agora</a>
+                <a href="#funcionalidades" class="btn btn-outline btn-hero-outline">Conhecer Recursos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Funcionalidades -->
+    <section id="funcionalidades" class="features">
+        <div class="section-title">
+            <h2>Tudo o que você precisa para a gestão</h2>
+            <p>Substitua planilhas complexas por um sistema feito para criadores e proprietários.</p>
+        </div>
+
+        <div class="grid-features">
+            <div class="card">
+                <h3>Ficha Completa do Animal</h3>
+                <p>Registre genealogia, raça, identificação (brinco ou chip), documentação, fotos e histórico completo de cada animal da propriedade.</p>
+            </div>
+            <div class="card">
+                <h3>Controle Sanitário</h3>
+                <p>Alertas automáticos de vacinas, vermifugação, exames obrigatórios, controle de parasitas e prontuário veterinário detalhado.</p>
+            </div>
+
+            <div class="card">
+                <h3>Nutrição e Manejo</h3>
+                <p>Controle dietas por lote ou indivíduo, suplementação mineral e receba avisos sobre os ciclos periódicos de manejo.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Planos -->
+    <section id="planos" class="pricing">
+        <div class="pricing-container">
+            <div class="section-title">
+                <h2>Planos flexíveis para o tamanho do seu plantel</h2>
+                <p>Comece gratuitamente e evolua conforme a sua necessidade.</p>
+            </div>
+
+            <div class="grid-pricing">
+                <!-- Plano Básico -->
+                <div class="price-card">
+                    <h3>Acesso Básico</h3>
+                    <div class="price">R$ 0<span>/mês</span></div>
+                    <p>Ideal para pequenas propriedades.</p>
+                    <ul class="price-features">
+                        <li>✓ Apenas 1 espécie de criação cadastrada</li>
+                        <li>✓ Controle de vacinas e exames</li>
+                        <li>✓ Agenda básica de cuidados</li>
+                        <li>✗ Acesso multiusuário</li>
+                    </ul>
+                    <button class="btn btn-outline btn-full btn-plano" data-plano="Acesso Básico (Grátis)">Criar Conta Grátis</button>
+                </div>
+
+                <!-- Plano Profissional -->
+                <div class="price-card featured">
+                    <h3>Acesso Profissional.</h3>
+                    <div class="price">R$ 89<span>/mês</span></div>
+                    <p>Ideal para grandes propriedades e CT's.</p>
+                    <ul class="price-features">
+                        <li>✓ Quantidade ilimitada de criação cadastrada</li>
+                        <li>✓ Controle de vacinas e exames</li>
+                        <li>✓ Alertas via WhatsApp/E-mail</li>
+                        <li>✓ Gestão financeira por animal</li>
+                        <li>✓ Acesso com token para multiusuários</li>
+                        
+                    </ul>
+                    <button class="btn btn-primary btn-full btn-plano" data-plano="Acesso Profissional (R$ 89/mês)">Assinar Plano</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer id="contato">
+        <p>&copy; 2026 Rebannho - Sistema de Gestão de animais. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- Ligação com o arquivo JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
